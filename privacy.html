@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Ink and Echo</title>
+  <meta name="description" content="Ink and Echo privacy policy. No data collected, no accounts, no tracking. Everything stays on your device.">
+  <meta name="theme-color" content="#0E0C0A">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="icons/ink-and-echo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <style>
+    .legal { max-width: 700px; margin: 0 auto; padding: 72px 0 80px; }
+    .legal h1 {
+      font-family: var(--serif);
+      font-size: 48px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+    .legal .updated { color: var(--ink-faint); font-size: 14px; margin: 0 0 12px; }
+    .legal .lede { color: var(--ink-soft); font-size: 19px; line-height: 1.55; margin: 24px 0 0; }
+    .legal h2 {
+      font-size: 26px;
+      margin: 52px 0 10px;
+    }
+    .legal p, .legal li { color: var(--ink-soft); font-size: 16px; line-height: 1.6; }
+    .legal ul { padding-left: 22px; margin: 12px 0 0; }
+    .legal li { margin-bottom: 10px; }
+    .legal li::marker { color: var(--ink-muted); }
+    @media (max-width: 640px) {
+      .legal { padding: 48px 0 48px; }
+      .legal h1 { font-size: 36px; }
+      .legal h2 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="bar">
+      <a class="brand" href="/">
+        <img class="monogram" src="icons/ink-and-echo.svg" alt="" aria-hidden="true" width="22" height="22">
+        <span class="wordmark">Ink <em>and</em> Echo</span>
+      </a>
+      <nav class="topbar-nav">
+        <a class="topbar-link" href="https://github.com/rRexhepi/InkAndEcho">Source</a>
+        <a class="topbar-cta" href="https://cash.app/$Rexhep">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal">
+      <h1>Privacy</h1>
+      <p class="updated">Last updated July 2026.</p>
+      <p class="lede">Ink and Echo collects no data. There are no accounts, no analytics, no ads, and no tracking. Your books, your audio, your notes, and your reading progress never leave your device.</p>
+
+      <h2>Everything stays on your device</h2>
+      <ul>
+        <li>Ebooks and audiobooks you import are copied into the app's private container. They are never uploaded anywhere.</li>
+        <li>Highlights, notes, bookmarks, and reading and listening progress are stored locally.</li>
+        <li>Read-along sync is computed entirely on your device. The app transcribes and aligns your audiobook locally, and the resulting alignment map is a file in the app's container. No audio, text, or metadata is sent to any server.</li>
+      </ul>
+
+      <h2>The one network request</h2>
+      <p>The first time you sync a book, the app downloads the on-device speech recognition model it uses for alignment (openai whisper-base.en, about 150&nbsp;MB, fetched from Hugging Face). This is a one-time download of a model file. The request carries nothing about you or your library. After that, alignment and everything else in the app work fully offline.</p>
+
+      <h2>What the Apple privacy manifest says</h2>
+      <p>This page mirrors the privacy manifest shipped inside the app:</p>
+      <ul>
+        <li>Tracking: none. The app does not track you across apps or websites, and declares no tracking domains.</li>
+        <li>Data collected: none. No data types are collected, linked to you, or used for tracking.</li>
+        <li>Third-party SDKs: no analytics SDKs, no ad networks.</li>
+        <li>Required-reason APIs: user defaults for the app's own settings, file timestamps for managing imported books inside the app's container, and free disk space checks before writing inside the app's container. All declared for in-app use only.</li>
+      </ul>
+
+      <h2>Deleting your data</h2>
+      <p>Remove a book inside the app, or delete the app itself. Everything goes with it. There is no server, so no copy exists anywhere else.</p>
+
+      <h2>Support</h2>
+      <p>Questions, bug reports, or feature requests: open an issue on <a href="https://github.com/rRexhepi/InkAndEcho/issues">GitHub</a> or email <a href="mailto:rexhep.rexhepi.5@gmail.com">rexhep.rexhepi.5@gmail.com</a>.</p>
+
+      <h2>Changes</h2>
+      <p>If the app's privacy behavior ever changes, this page and the in-app privacy manifest will be updated together, and the change will be called out in the release notes.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="bar">
+      <span class="footmark">Ink <em>and</em> Echo © <span id="year"></span> Rexhep Rexhepi</span>
+      <a href="https://github.com/rRexhepi/InkAndEcho">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
