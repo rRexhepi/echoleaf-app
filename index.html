@@ -42,6 +42,7 @@
         <button role="tab" aria-controls="panel-linux"   aria-selected="false" id="tab-linux">Linux</button>
       </nav>
       <p class="install-note">Apps installed from the v0.1.9 Android and v0.1.8 Windows and Linux downloads on this page still appear in your launcher, Start menu, or app menu as Ink and Echo.</p>
+      <p class="install-formats"><a href="#formats">Supported formats</a></p>
 
       <section role="tabpanel" id="panel-ios" aria-labelledby="tab-ios">
         <h2>iPhone and iPad</h2>
@@ -143,7 +144,7 @@ flutter build linux --release
 
     <section class="formats" id="formats" aria-labelledby="formats-heading">
       <h2 id="formats-heading">Supported formats</h2>
-      <p class="formats-lead">Echoleaf imports DRM-free ebooks and audiobooks directly on your device. Support below reflects current Echoleaf builds; older release downloads linked above may precede recent audio format additions.</p>
+      <p class="formats-lead">Echoleaf imports DRM-free ebooks and audiobooks on your device. Older downloads above may predate the latest audio format additions.</p>
 
       <h3>Audiobooks</h3>
       <dl class="format-list">
@@ -152,7 +153,7 @@ flutter build linux --release
           <dd><code>.m4b</code>, <code>.m4a</code>, <code>.m4p</code> (DRM-free only), <code>.mp3</code>, <code>.wav</code>, <code>.aac</code>, <code>.flac</code>, Ogg Vorbis (<code>.ogg</code>), Ogg Opus (<code>.opus</code>), and <code>.mp4</code> (with an audio track).</dd>
         </div>
       </dl>
-      <p class="format-note">On iPhone, iPad, and Mac, Ogg Vorbis and Ogg Opus are decoded at attach time in new Echoleaf builds. On Windows, install ffmpeg as listed in the Windows tab above.</p>
+      <p class="format-note">On iPhone, iPad, and Mac, Ogg Vorbis and Ogg Opus are supported in builds that include the decoder (decoded at attach time). On Windows, install ffmpeg as listed in the Windows tab.</p>
 
       <h3>Ebooks</h3>
       <dl class="format-list">
@@ -168,13 +169,13 @@ flutter build linux --release
           <dt>Windows and Linux</dt>
           <dd>
             Built in: EPUB (<code>.epub</code>) and legacy MOBI (<code>.mobi</code>, <code>.prc</code>, <code>.azw</code>).<br>
-            With Calibre (included in the Linux Full package): <code>.pdf</code>, <code>.azw3</code>, <code>.rtf</code>, <code>.docx</code>, <code>.lit</code>, <code>.fb2</code>, <code>.odt</code>, <code>.txt</code>, <code>.html</code>, and <code>.htm</code>.
+            With optional <a href="https://calibre-ebook.com/download">Calibre</a> (included in Linux Full; optional install on Windows and Linux Lite): <code>.pdf</code>, <code>.azw3</code>, <code>.rtf</code>, <code>.docx</code>, <code>.lit</code>, <code>.fb2</code>, <code>.odt</code>, <code>.txt</code>, <code>.html</code>, and <code>.htm</code>.
           </dd>
         </div>
       </dl>
 
       <h3>Copy protection (DRM) &amp; unsupported files</h3>
-      <p class="format-copy">Echoleaf only opens DRM-free files. Copy-protected audiobooks and ebooks — including purchased FairPlay <code>.m4p</code> or protected <code>.m4b</code> files, Audible <code>.aax</code> files, and DRM-locked ebooks — cannot be played or imported. Project formats such as Scrivener (<code>.scriv</code>, <code>.scrivx</code>) are not supported; export to EPUB or PDF first.</p>
+      <p class="format-copy">Echoleaf only opens DRM-free files. Copy-protected audiobooks and ebooks — including purchased FairPlay <code>.m4p</code> or protected <code>.m4b</code> files, Audible <code>.aax</code> files, and DRM-locked ebooks — cannot be played or imported. Project formats such as Scrivener (<code>.scriv</code>, <code>.scrivx</code>) are not supported; export to EPUB first.</p>
     </section>
   </main>
 
