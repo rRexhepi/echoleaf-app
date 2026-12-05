@@ -151,6 +151,11 @@ main {
   margin: 0;
   letter-spacing: 0;
 }
+.hero .formerly {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin: 12px 0 0;
+}
 
 /* ===== Install ===== */
 .install {
@@ -281,6 +286,7 @@ footer a:hover { color: var(--ink-soft); text-decoration: none; }
   .hero-mark { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 18px; }
   .hero h1 { font-size: 56px; letter-spacing: -0.02em; }
   .hero .kicker { font-size: 18px; }
+  .hero .formerly { font-size: 13px; margin-top: 10px; }
   .tabs { width: 100%; justify-content: space-between; }
   .tabs button { padding: 8px 10px; font-size: 13px; }
   h2 { font-size: 30px; }
