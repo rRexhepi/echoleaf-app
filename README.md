@@ -1,8 +1,8 @@
 # ink-and-echo-app
 
-Public landing page for [Echoleaf](https://github.com/rRexhepi/InkAndEcho) (formerly Ink and Echo) — the audiobook + ebook sync reader. Tabbed install instructions for iOS, macOS (Catalyst), Android, Windows, and Linux.
+Public landing page for [Echoleaf](https://github.com/rRexhepi/Echoleaf) (formerly Ink and Echo) — the audiobook + ebook sync reader. Tabbed install instructions for iOS, macOS (Catalyst), Android, Windows, and Linux.
 
-Lives at: **https://rrexhepi.github.io/ink-and-echo-app/**
+Lives at: **https://rrexhepi.github.io/echoleaf-app/**
 
 ## Stack
 
@@ -19,7 +19,7 @@ Plain HTML + CSS + a few lines of vanilla JS. No build step, no framework, no de
 Each download link carries a `data-link="<key>"` attribute. The markup pattern:
 
 ```html
-<a class="link" href="https://github.com/rRexhepi/ink-and-echo-app/releases/download/v0.2.0/ink-and-echo_0.2.0_amd64.deb" data-link="linux-deb-lite">Download ink-and-echo_0.2.0_amd64.deb</a>
+<a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.2.0/ink-and-echo_0.2.0_amd64.deb" data-link="linux-deb-lite">Download ink-and-echo_0.2.0_amd64.deb</a>
 ```
 
 Keys in use:
