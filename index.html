@@ -50,7 +50,7 @@
         <ol class="steps">
           <li>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> from the App Store.</li>
           <li>Tap the invitation link above.</li>
-          <li>Open the beta app and import an audiobook plus an ebook (.epub, .mobi, or .pdf).</li>
+          <li>Open the beta app and import an audiobook plus an ebook.</li>
         </ol>
         <p class="muted">App Store listing coming soon.</p>
       </section>
@@ -63,7 +63,7 @@
           <li>Echoleaf runs as a Mac Catalyst build. The same TestFlight invite covers Mac.</li>
           <li>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight for Mac</a>.</li>
           <li>Open the invitation link, then install from TestFlight.</li>
-          <li>Import an audiobook plus an ebook (.epub, .mobi, or .pdf).</li>
+          <li>Import an audiobook plus an ebook.</li>
         </ol>
         <p class="muted">Mac App Store listing arrives with the iOS App Store release.</p>
       </section>
@@ -116,13 +116,13 @@
         <p>Two builds. Both ship the same binary; the difference is whether Calibre is pulled in as a dependency.</p>
 
         <h3>Lite — recommended for most</h3>
-        <p class="muted">EPUB + MOBI import, audiobook + sync. <strong>~80&nbsp;MB installed.</strong> No Calibre.</p>
+        <p class="muted">Built-in EPUB and legacy MOBI import, audiobook + sync. <strong>~80&nbsp;MB installed.</strong> No Calibre.</p>
         <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.1.8/ink-and-echo_0.1.8_amd64.deb" data-link="linux-deb-lite">Download ink-and-echo_0.1.8_amd64.deb</a> <span class="muted">(23 MB)</span></p>
         <p>Double-click the file in Files to install via the Software Center, or in a terminal:</p>
         <pre><code>sudo apt install ~/Downloads/ink-and-echo_0.1.8_amd64.deb</code></pre>
 
-        <h3>Full — every format</h3>
-        <p class="muted">Adds Calibre as a hard dependency so PDF, AZW3, RTF, DOCX, LIT, FB2 and the rest import out of the box. <strong>~620&nbsp;MB installed</strong> (Calibre brings Python + Qt + WebEngine).</p>
+        <h3>Full — with Calibre</h3>
+        <p class="muted">Adds Calibre as a hard dependency so PDF, AZW3, RTF, DOCX, LIT, FB2, ODT, TXT, and HTML import out of the box. <strong>~620&nbsp;MB installed</strong> (Calibre brings Python + Qt + WebEngine).</p>
         <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.1.8/ink-and-echo-full_0.1.8_amd64.deb" data-link="linux-deb-full">Download ink-and-echo-full_0.1.8_amd64.deb</a> <span class="muted">(23 MB)</span></p>
         <p>Double-click the file in Files to install via the Software Center, or in a terminal:</p>
         <pre><code>sudo apt install ~/Downloads/ink-and-echo-full_0.1.8_amd64.deb</code></pre>
@@ -139,6 +139,42 @@ flutter build linux --release
 ./build/linux/x64/release/bundle/ink_and_echo</code></pre>
         </details>
       </section>
+    </section>
+
+    <section class="formats" id="formats" aria-labelledby="formats-heading">
+      <h2 id="formats-heading">Supported formats</h2>
+      <p class="formats-lead">Echoleaf imports DRM-free ebooks and audiobooks directly on your device. Support below reflects current Echoleaf builds; older release downloads linked above may precede recent audio format additions.</p>
+
+      <h3>Audiobooks</h3>
+      <dl class="format-list">
+        <div class="format-row">
+          <dt>All platforms</dt>
+          <dd><code>.m4b</code>, <code>.m4a</code>, <code>.m4p</code> (DRM-free only), <code>.mp3</code>, <code>.wav</code>, <code>.aac</code>, <code>.flac</code>, Ogg Vorbis (<code>.ogg</code>), Ogg Opus (<code>.opus</code>), and <code>.mp4</code> (with an audio track).</dd>
+        </div>
+      </dl>
+      <p class="format-note">On iPhone, iPad, and Mac, Ogg Vorbis and Ogg Opus are decoded at attach time in new Echoleaf builds. On Windows, install ffmpeg as listed in the Windows tab above.</p>
+
+      <h3>Ebooks</h3>
+      <dl class="format-list">
+        <div class="format-row">
+          <dt>iPhone, iPad, and Mac</dt>
+          <dd>EPUB (<code>.epub</code>), legacy MOBI (<code>.mobi</code>, <code>.prc</code>, <code>.azw</code>), and PDF (<code>.pdf</code>).</dd>
+        </div>
+        <div class="format-row">
+          <dt>Android</dt>
+          <dd>EPUB (<code>.epub</code>), legacy MOBI (<code>.mobi</code>, <code>.prc</code>, <code>.azw</code>), and PDF (<code>.pdf</code>).</dd>
+        </div>
+        <div class="format-row">
+          <dt>Windows and Linux</dt>
+          <dd>
+            Built in: EPUB (<code>.epub</code>) and legacy MOBI (<code>.mobi</code>, <code>.prc</code>, <code>.azw</code>).<br>
+            With Calibre (included in the Linux Full package): <code>.pdf</code>, <code>.azw3</code>, <code>.rtf</code>, <code>.docx</code>, <code>.lit</code>, <code>.fb2</code>, <code>.odt</code>, <code>.txt</code>, <code>.html</code>, and <code>.htm</code>.
+          </dd>
+        </div>
+      </dl>
+
+      <h3>Copy protection (DRM) &amp; unsupported files</h3>
+      <p class="format-copy">Echoleaf only opens DRM-free files. Copy-protected audiobooks and ebooks — including purchased FairPlay <code>.m4p</code> or protected <code>.m4b</code> files, Audible <code>.aax</code> files, and DRM-locked ebooks — cannot be played or imported. Project formats such as Scrivener (<code>.scriv</code>, <code>.scrivx</code>) are not supported; export to EPUB or PDF first.</p>
     </section>
   </main>
 

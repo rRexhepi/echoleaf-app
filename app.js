@@ -2,7 +2,7 @@
   const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
   const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
 
-  function selectTab(target, focus = false) {
+  function selectTab(target, focus = false, updateHash = true) {
     tabs.forEach((tab, i) => {
       const selected = tab === target;
       tab.setAttribute('aria-selected', selected ? 'true' : 'false');
@@ -10,8 +10,10 @@
       panels[i].hidden = !selected;
     });
     if (focus) target.focus();
-    const id = target.id.replace(/^tab-/, '');
-    if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+    if (updateHash) {
+      const id = target.id.replace(/^tab-/, '');
+      if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+    }
   }
 
   tabs.forEach(tab => {
@@ -41,7 +43,7 @@
     else if (/Windows/.test(ua)) auto = 'windows';
     else if (/Linux/.test(ua)) auto = 'linux';
     const autoTab = document.getElementById('tab-' + auto);
-    if (autoTab) selectTab(autoTab);
+    if (autoTab) selectTab(autoTab, false, !hash);
   }
 
   // Footer year.
