@@ -41,7 +41,6 @@
         <button role="tab" aria-controls="panel-windows" aria-selected="false" id="tab-windows">Windows</button>
         <button role="tab" aria-controls="panel-linux"   aria-selected="false" id="tab-linux">Linux</button>
       </nav>
-      <p class="install-note">Apps installed from the v0.1.8 Windows and Linux downloads on this page still appear in your Start menu or app menu as Ink and Echo.</p>
       <p class="install-formats"><a href="#formats">Supported formats</a></p>
 
       <section role="tabpanel" id="panel-ios" aria-labelledby="tab-ios">
@@ -102,7 +101,7 @@
       <section role="tabpanel" id="panel-windows" aria-labelledby="tab-windows" hidden>
         <h2>Windows</h2>
         <p class="req">Windows 10 1903 or later. x64 and ARM64.</p>
-        <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.1.8/ink_and_echo-0.1.8-windows-x64.exe" data-link="windows-installer">Download ink_and_echo-0.1.8-windows-x64.exe</a> <span class="muted">(21 MB)</span></p>
+        <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.2.1/echoleaf-0.2.1-windows-x64.exe" data-link="windows-installer">Download echoleaf-0.2.1-windows-x64.exe</a> <span class="muted">(21 MB)</span></p>
         <ol class="steps">
           <li>Install <a href="https://www.gyan.dev/ffmpeg/builds/">ffmpeg</a> with <code>winget install Gyan.FFmpeg</code>.</li>
           <li>Run the downloaded installer.</li>
@@ -118,15 +117,15 @@
 
         <h3>Lite — recommended for most</h3>
         <p class="muted">Built-in EPUB and legacy MOBI import, audiobook + sync. <strong>~80&nbsp;MB installed.</strong> No Calibre.</p>
-        <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.1.8/ink-and-echo_0.1.8_amd64.deb" data-link="linux-deb-lite">Download ink-and-echo_0.1.8_amd64.deb</a> <span class="muted">(23 MB)</span></p>
+        <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.2.1/echoleaf_0.2.1_amd64.deb" data-link="linux-deb-lite">Download echoleaf_0.2.1_amd64.deb</a> <span class="muted">(23 MB)</span></p>
         <p>Double-click the file in Files to install via the Software Center, or in a terminal:</p>
-        <pre><code>sudo apt install ~/Downloads/ink-and-echo_0.1.8_amd64.deb</code></pre>
+        <pre><code>sudo apt install ~/Downloads/echoleaf_0.2.1_amd64.deb</code></pre>
 
         <h3>Full — with Calibre</h3>
         <p class="muted">Adds Calibre as a hard dependency so PDF, AZW3, RTF, DOCX, LIT, FB2, ODT, TXT, and HTML import out of the box. <strong>~620&nbsp;MB installed</strong> (Calibre brings Python + Qt + WebEngine).</p>
-        <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.1.8/ink-and-echo-full_0.1.8_amd64.deb" data-link="linux-deb-full">Download ink-and-echo-full_0.1.8_amd64.deb</a> <span class="muted">(23 MB)</span></p>
+        <p><a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.2.1/echoleaf-full_0.2.1_amd64.deb" data-link="linux-deb-full">Download echoleaf-full_0.2.1_amd64.deb</a> <span class="muted">(23 MB)</span></p>
         <p>Double-click the file in Files to install via the Software Center, or in a terminal:</p>
-        <pre><code>sudo apt install ~/Downloads/ink-and-echo-full_0.1.8_amd64.deb</code></pre>
+        <pre><code>sudo apt install ~/Downloads/echoleaf-full_0.2.1_amd64.deb</code></pre>
 
         <p class="muted">Launch from your app menu or run <code>ink_and_echo</code> from a terminal. The lite build can pick up Calibre later with <code>sudo apt install calibre</code>.</p>
 
@@ -134,7 +133,7 @@
         <details class="from-source">
           <summary>Build from source</summary>
           <pre><code>git clone https://github.com/rRexhepi/Echoleaf.git
-cd InkAndEcho/xplatform
+cd Echoleaf/xplatform
 flutter pub get
 flutter build linux --release
 ./build/linux/x64/release/bundle/ink_and_echo</code></pre>

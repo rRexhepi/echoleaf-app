@@ -19,7 +19,7 @@ Plain HTML + CSS + a few lines of vanilla JS. No build step, no framework, no de
 Each download link carries a `data-link="<key>"` attribute. The markup pattern:
 
 ```html
-<a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.2.0/ink-and-echo_0.2.0_amd64.deb" data-link="linux-deb-lite">Download ink-and-echo_0.2.0_amd64.deb</a>
+<a class="link" href="https://github.com/rRexhepi/echoleaf-app/releases/download/v0.2.1/echoleaf_0.2.1_amd64.deb" data-link="linux-deb-lite">Download echoleaf_0.2.1_amd64.deb</a>
 ```
 
 Keys in use:
