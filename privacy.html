@@ -53,7 +53,7 @@
   <main>
     <section class="legal">
       <h1>Privacy</h1>
-      <p class="updated">Last updated July 2026.</p>
+      <p class="updated">Last updated December 2026.</p>
       <p class="lede">Echoleaf collects no data. There are no accounts, no analytics, no ads, and no tracking. Your books, your audio, your notes, and your reading progress never leave your device.</p>
 
       <h2>Everything stays on your device</h2>
@@ -63,8 +63,9 @@
         <li>Read-along sync is computed entirely on your device. The app transcribes and aligns your audiobook locally, and the resulting alignment map is a file in the app's container. No audio, text, or metadata is sent to any server.</li>
       </ul>
 
-      <h2>The one network request</h2>
+      <h2>Network requests</h2>
       <p>The first time you sync a book, the app downloads the on-device speech recognition model it uses for alignment (openai whisper-base.en, about 150&nbsp;MB, fetched from Hugging Face). This is a one-time download of a model file. The request carries nothing about you or your library. After that, alignment and everything else in the app work fully offline.</p>
+      <p>On Android, Windows, and Linux, the app also checks GitHub once a day for a newer version. GitHub sees the request like any web visit, and nothing about you or your books is sent. You can turn this off in Settings&nbsp;&gt;&nbsp;About. The iPhone, iPad, and Mac apps do not make this check.</p>
 
       <h2>What the Apple privacy manifest says</h2>
       <p>This page mirrors the privacy manifest shipped inside the app:</p>
