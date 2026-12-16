@@ -53,11 +53,11 @@
     <section class="legal">
       <h1>Privacy</h1>
       <p class="updated">Last updated December 2026.</p>
-      <p class="lede">Echoleaf collects no data. There are no Echoleaf accounts, no analytics, no ads, and no tracking. Your library is stored locally on your device by default, and only leaves it through features you choose&mdash;optional iCloud Drive sync, manual exports, transfers to a paired Apple Watch, or OS device backups.</p>
+      <p class="lede">Echoleaf collects no data. There are no Echoleaf accounts, no analytics, no ads, and no tracking. Echoleaf stores your library locally on your device by default, with optional iCloud Drive sync off by default on supporting Apple versions; your operating system's device backups may separately include app data depending on your system settings.</p>
 
       <h2>Local storage by default</h2>
       <ul>
-        <li>Ebooks and audiobooks you import are copied into the app's private container on your device. By default they stay local and are not uploaded anywhere.</li>
+        <li>Ebooks and audiobooks you import are copied into the app's private container on your device. Echoleaf stores them locally by default and does not sync them unless you turn on optional iCloud Drive sync; OS device backups may separately include app data depending on your system settings.</li>
         <li>Highlights, notes, bookmarks, and reading and listening positions are stored locally on your device by default.</li>
         <li>Read-along alignment is computed entirely on your device. The app transcribes and aligns your audiobook locally, and saves the resulting alignment map in the app's container. No audio, text, or metadata is sent to any transcription or developer server.</li>
         <li>Manual exports (such as library backups, sync backups, and exported highlights, notes, or bookmarks) are written only where you choose to save or share them. On iPhone, if you send an audiobook to a paired Apple Watch, the audio and listening position are transferred directly between your paired devices through Apple's WatchConnectivity.</li>
@@ -74,7 +74,7 @@
       </ul>
 
       <h2>Network requests</h2>
-      <p>The first time you align a book, the app downloads the on-device speech recognition model it uses for alignment (openai whisper-base.en, about 150&nbsp;MB, fetched from Hugging Face). This is a one-time download of a model file. Echoleaf sends no account, library, book, audio or reading data with it, and Echoleaf's developer receives nothing from it. As the file host, Hugging Face sees your device's IP address and standard request headers, under its own <a href="https://huggingface.co/privacy">privacy policy</a>. After that, alignment and reading work offline.</p>
+      <p>When you align a book, if the selected on-device speech recognition model is not already available on your device, the app downloads the model files from Hugging Face. Echoleaf sends no account, library, book, audio or reading data with model downloads, and Echoleaf's developer receives nothing from them. As the file host, Hugging Face sees your device's IP address and standard request headers, under its own <a href="https://huggingface.co/privacy">privacy policy</a>. Once the selected model is on your device, transcription, alignment, and reading run locally and work offline.</p>
       <p>If you turn on optional iCloud Drive sync on a supporting Apple version, your device communicates with Apple's iCloud services to keep your library in sync.</p>
       <p>On Android, Windows, and Linux, the app also checks GitHub once a day for a newer version. GitHub sees the request like any web visit, and nothing about you or your books is sent. You can turn this off in Settings&nbsp;&gt;&nbsp;About. The iPhone, iPad, and Mac apps do not make this check.</p>
 
@@ -92,7 +92,7 @@
 
       <h2>Deleting your data</h2>
       <p>Removing a book inside the app deletes its local copy on that device. If optional iCloud Drive sync is enabled, that removal also deletes the book from iCloud Drive and from your other synced devices.</p>
-      <p>Uninstalling the app deletes its local container on that device, but does not delete copies already stored in your iCloud Drive, on other synced devices, on a paired Apple Watch, in manual exports you saved, or in device backups (such as iCloud Backup or computer backups) managed by your operating system. To remove synced data from iCloud Drive, delete it through your Apple Account's iCloud storage settings or remove books while sync is turned on. Echoleaf has no developer server, so no copy is held by the developer.</p>
+      <p>Uninstalling the app is different from removing a book while sync is on: uninstalling does not sync deletions to iCloud Drive or other synced devices, and does not delete manual exports you saved or OS-managed device backups. Depending on your platform and system settings, uninstalling may remove local app data on that device or leave local files behind, and on iPhone may also affect a paired Apple Watch's companion app data. Echoleaf has no developer server, so no copy is held by the developer.</p>
 
       <h2>Support</h2>
       <p>Questions, bug reports, or feature requests: open an issue on <a href="https://github.com/rRexhepi/echoleaf-app/issues">GitHub</a> or email <a href="mailto:rexhep.rexhepi.5@gmail.com">rexhep.rexhepi.5@gmail.com</a>.</p>
